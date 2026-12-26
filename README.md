@@ -1,6 +1,6 @@
 # Yahye Hassan
 
-**Full Stack Web Developer | Graphic Designer** <br/>
+**Full Stack Web Developer** <br/>
 
 Hi there! I'm Yahye Hassan, a passionate web developer and creative designer based in Somalia. I specialize in building responsive, modern websites and digital products with a strong focus on design and user experience. <br/>
 
